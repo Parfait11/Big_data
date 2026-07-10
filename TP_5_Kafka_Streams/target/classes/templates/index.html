@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>TP5 - Exercice 3 : Producteur de clics</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 80px; }
+        button {
+            padding: 20px 40px;
+            font-size: 20px;
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:active { background-color: #1b5e20; }
+        #counter { margin-top: 20px; font-size: 18px; color: #333; }
+        #userId { color: #777; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <h1>TP5 - Exercice 3 : Comptage de clics avec Kafka Streams</h1>
+    <button id="clickButton">Cliquez ici</button>
+    <p id="counter">Clics envoyés localement : 0</p>
+    <p id="userId"></p>
+
+    <script>
+        let userId = sessionStorage.getItem('userId');
+        if (!userId) {
+            userId = 'user' + Math.floor(Math.random() * 1000);
+            sessionStorage.setItem('userId', userId);
+        }
+        document.getElementById('userId').innerText = 'Utilisateur : ' + userId;
+
+        let localCount = 0;
+        document.getElementById('clickButton').addEventListener('click', () => {
+            fetch('/click?userId=' + encodeURIComponent(userId), { method: 'POST' })
+                .then(() => {
+                    localCount++;
+                    document.getElementById('counter').innerText = 'Clics envoyés localement : ' + localCount;
+                })
+                .catch(err => console.error('Erreur envoi clic', err));
+        });
+    </script>
+</body>
+</html>

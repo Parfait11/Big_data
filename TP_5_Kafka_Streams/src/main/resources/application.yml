@@ -1,0 +1,10 @@
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+  thymeleaf:
+    cache: false
+
+logging:
+  level:
+    ma.dimba: INFO
+    org.apache.kafka: WARN

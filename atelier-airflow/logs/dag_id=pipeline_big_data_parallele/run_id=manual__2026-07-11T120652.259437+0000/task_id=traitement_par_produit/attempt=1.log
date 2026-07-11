@@ -1,0 +1,15 @@
+[2026-07-11T12:06:59.791+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pipeline_big_data_parallele.traitement_par_produit manual__2026-07-11T12:06:52.259437+00:00 [queued]>
+[2026-07-11T12:06:59.844+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pipeline_big_data_parallele.traitement_par_produit manual__2026-07-11T12:06:52.259437+00:00 [queued]>
+[2026-07-11T12:06:59.855+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-07-11T12:06:59.907+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): traitement_par_produit> on 2026-07-11 12:06:52.259437+00:00
+[2026-07-11T12:06:59.933+0000] {standard_task_runner.py:60} INFO - Started process 624 to run task
+[2026-07-11T12:06:59.955+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'pipeline_big_data_parallele', 'traitement_par_produit', 'manual__2026-07-11T12:06:52.259437+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/pipeline_big_data_parallele.py', '--cfg-path', '/tmp/tmpnqkn3my4']
+[2026-07-11T12:06:59.971+0000] {standard_task_runner.py:88} INFO - Job 15: Subtask traitement_par_produit
+[2026-07-11T12:07:00.238+0000] {task_command.py:423} INFO - Running <TaskInstance: pipeline_big_data_parallele.traitement_par_produit manual__2026-07-11T12:06:52.259437+00:00 [running]> on host 6eb290d89e4a
+[2026-07-11T12:07:00.781+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pipeline_big_data_parallele' AIRFLOW_CTX_TASK_ID='traitement_par_produit' AIRFLOW_CTX_EXECUTION_DATE='2026-07-11T12:06:52.259437+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-07-11T12:06:52.259437+00:00'
+[2026-07-11T12:07:00.817+0000] {logging_mixin.py:188} INFO - Traitement par produit termine.
+[2026-07-11T12:07:00.819+0000] {logging_mixin.py:188} INFO - {'PC': 24500.0, 'Clavier': 1500.0, 'Souris': 1500.0, 'Ecran': 12100.0}
+[2026-07-11T12:07:00.823+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-07-11T12:07:00.893+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=pipeline_big_data_parallele, task_id=traitement_par_produit, execution_date=20260711T120652, start_date=20260711T120659, end_date=20260711T120700
+[2026-07-11T12:07:01.060+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-07-11T12:07:01.181+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

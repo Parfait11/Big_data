@@ -1,0 +1,151 @@
+[2026-07-11T12:05:05.428+0000] {processor.py:161} INFO - Started process (PID=572) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:05:05.445+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:05:05.454+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:05:05.453+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:05:05.582+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:05:06.158+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:05:06.157+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:pipeline_big_data_parallele
+[2026-07-11T12:05:06.194+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:05:06.193+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:pipeline_big_data_parallele
+[2026-07-11T12:05:06.216+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:05:06.216+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:pipeline_big_data_parallele
+[2026-07-11T12:05:06.219+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:05:06.218+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:05:06.260+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:05:06.259+0000] {dag.py:3058} INFO - Creating ORM DAG for pipeline_big_data_parallele
+[2026-07-11T12:05:06.263+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:05:06.262+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:05:06.315+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.905 seconds
+[2026-07-11T12:10:10.911+0000] {processor.py:161} INFO - Started process (PID=675) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:10:10.970+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:10:11.048+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:10:11.031+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:10:12.971+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:10:14.274+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:10:14.270+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:10:14.954+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:10:14.940+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:10:16.126+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 5.410 seconds
+[2026-07-11T12:10:48.988+0000] {processor.py:161} INFO - Started process (PID=687) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:10:49.014+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:10:49.047+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:10:49.032+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:10:49.989+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:10:51.264+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:10:51.261+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:10:51.937+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:10:51.934+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:10:52.599+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 3.726 seconds
+[2026-07-11T12:11:24.442+0000] {processor.py:161} INFO - Started process (PID=702) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:11:24.502+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:11:24.578+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:11:24.535+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:11:25.298+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:11:26.478+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:11:26.474+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:11:26.980+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:11:26.966+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:11:27.871+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 3.618 seconds
+[2026-07-11T12:11:58.529+0000] {processor.py:161} INFO - Started process (PID=717) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:11:58.532+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:11:58.535+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:11:58.534+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:11:58.592+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:11:58.675+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:11:58.674+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:11:58.709+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:11:58.709+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:11:58.761+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.243 seconds
+[2026-07-11T12:12:29.046+0000] {processor.py:161} INFO - Started process (PID=732) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:12:29.048+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:12:29.050+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:12:29.049+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:12:29.092+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:12:29.141+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:12:29.140+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:12:29.161+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:12:29.161+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:12:29.197+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.157 seconds
+[2026-07-11T12:12:59.384+0000] {processor.py:161} INFO - Started process (PID=747) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:12:59.386+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:12:59.388+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:12:59.388+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:12:59.428+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:12:59.476+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:12:59.475+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:12:59.496+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:12:59.495+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:12:59.536+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.158 seconds
+[2026-07-11T12:13:29.747+0000] {processor.py:161} INFO - Started process (PID=762) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:13:29.749+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:13:29.751+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:13:29.751+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:13:29.788+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:13:29.839+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:13:29.838+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:13:29.859+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:13:29.859+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:13:29.898+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.156 seconds
+[2026-07-11T12:14:00.183+0000] {processor.py:161} INFO - Started process (PID=777) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:14:00.185+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:14:00.188+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:14:00.187+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:14:00.240+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:14:00.410+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:14:00.409+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:14:00.468+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:14:00.467+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:14:00.516+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.341 seconds
+[2026-07-11T12:14:30.906+0000] {processor.py:161} INFO - Started process (PID=792) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:14:30.909+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:14:30.910+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:14:30.910+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:14:30.949+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:14:30.996+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:14:30.996+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:14:31.018+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:14:31.018+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:14:31.060+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.161 seconds
+[2026-07-11T12:15:01.299+0000] {processor.py:161} INFO - Started process (PID=807) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:15:01.302+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:15:01.304+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:15:01.303+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:15:01.441+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:15:01.640+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:15:01.639+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:15:01.804+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:15:01.803+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:15:01.908+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.614 seconds
+[2026-07-11T12:15:32.245+0000] {processor.py:161} INFO - Started process (PID=839) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:15:32.249+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:15:32.253+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:15:32.252+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:15:32.391+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:15:32.669+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:15:32.668+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:15:32.830+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:15:32.829+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:15:33.020+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.787 seconds
+[2026-07-11T12:16:04.697+0000] {processor.py:161} INFO - Started process (PID=873) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:16:04.704+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:16:04.748+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:16:04.746+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:16:04.907+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:16:05.170+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:16:05.169+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:16:05.236+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:16:05.235+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:16:05.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.654 seconds
+[2026-07-11T12:16:35.821+0000] {processor.py:161} INFO - Started process (PID=893) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:16:35.826+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:16:35.832+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:16:35.829+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:16:35.992+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:16:36.210+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:16:36.209+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:16:36.252+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:16:36.252+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:16:36.298+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.502 seconds
+[2026-07-11T12:17:06.555+0000] {processor.py:161} INFO - Started process (PID=913) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:17:06.559+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:17:06.563+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:17:06.562+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:17:06.645+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:17:06.775+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:17:06.774+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:17:06.826+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:17:06.825+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:17:06.916+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.379 seconds
+[2026-07-11T12:17:37.641+0000] {processor.py:161} INFO - Started process (PID=933) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:17:37.644+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:17:37.648+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:17:37.647+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:17:37.719+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:17:37.843+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:17:37.842+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:17:37.894+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:17:37.894+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:17:37.958+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.338 seconds
+[2026-07-11T12:18:08.858+0000] {processor.py:161} INFO - Started process (PID=953) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:18:08.861+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:18:08.863+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:18:08.863+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:18:08.905+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:18:08.971+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:18:08.971+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:18:08.996+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:18:08.996+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:18:09.044+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.195 seconds
+[2026-07-11T12:18:39.540+0000] {processor.py:161} INFO - Started process (PID=976) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:18:39.543+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:18:39.546+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:18:39.545+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:18:39.586+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:18:39.689+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:18:39.688+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:18:39.741+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:18:39.741+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:18:39.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.264 seconds
+[2026-07-11T12:19:09.928+0000] {processor.py:161} INFO - Started process (PID=996) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:19:09.932+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:19:09.935+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:19:09.934+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:19:09.999+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:19:10.104+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:19:10.103+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:19:10.167+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:19:10.167+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:19:10.231+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.314 seconds
+[2026-07-11T12:19:40.702+0000] {processor.py:161} INFO - Started process (PID=1016) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:19:40.705+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:19:40.707+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:19:40.707+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:19:40.772+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:19:40.840+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:19:40.840+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:19:40.871+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:19:40.870+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:19:40.918+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.225 seconds
+[2026-07-11T12:20:11.817+0000] {processor.py:161} INFO - Started process (PID=1036) to work on /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:20:11.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/pipeline_big_data_parallele.py for tasks to queue
+[2026-07-11T12:20:11.825+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:20:11.824+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:20:11.918+0000] {processor.py:840} INFO - DAG(s) 'pipeline_big_data_parallele' retrieved from /opt/airflow/dags/pipeline_big_data_parallele.py
+[2026-07-11T12:20:11.989+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:20:11.988+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-07-11T12:20:12.019+0000] {logging_mixin.py:188} INFO - [2026-07-11T12:20:12.019+0000] {dag.py:3823} INFO - Setting next_dagrun for pipeline_big_data_parallele to None, run_after=None
+[2026-07-11T12:20:12.069+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/pipeline_big_data_parallele.py took 0.268 seconds
